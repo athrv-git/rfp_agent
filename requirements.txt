@@ -1,0 +1,23 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+
+# LLM + Graph
+langgraph==0.2.30
+openai==1.51.0
+
+# Vector store
+faiss-cpu==1.8.0.post1
+
+# Docs
+python-docx==1.1.2
+
+# Frontend
+streamlit==1.38.0
+
+# Utils
+tiktoken==0.7.0
+numpy==1.26.4
+pandas==2.2.3
